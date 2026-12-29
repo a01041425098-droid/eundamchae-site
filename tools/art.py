@@ -12,6 +12,15 @@ SOFT = "#c9d2c6"
 WATER = "#b9c9c2"
 BG = "#f6f3ec"
 BASE_SHADOW = "#e9e4d8"
+# 한 끼 돌봄(죽·오트밀) — 따뜻한 아이보리 계열 보조색
+PEACH = "#ead0bd"
+BERRY = "#b9806f"
+NUT = "#dcc29c"
+SESAME = "#6d6661"
+BLACKSEED = "#57514b"
+PUMP = "#e7c873"
+CREAM = "#f4ead2"
+MUSH = "#c7ad86"
 
 
 def svg(inner, bg=BG, extra=""):
@@ -346,6 +355,128 @@ def non_slip_socks():
     return svg(_sock(70, 92) + _sock(180, 112))
 
 
+# ------------------------------------------------ 한 끼 돌봄 (죽·오트밀)
+
+def _steam(x1=178, x2=222, y=122):
+    return (
+        f'<path d="M{x1} {y} q-12 -14 0 -28 M{x2} {y} q12 -14 0 -28" fill="none" '
+        f'stroke="{SOFT}" stroke-width="5" stroke-linecap="round"/>'
+    )
+
+
+def _oat_cup(body, band, surface, seeds=None, seed_fill=LINE):
+    """뚜껑 연 오트밀·컵죽 한 컵 (자체 도형)"""
+    out = (
+        _steam(176, 224, 118)
+        + f'<path d="M126 158 L149 314 Q152 332 170 332 H230 Q248 332 251 314 L274 158 Z" fill="{body}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        + f'<path d="M137 214 H263 L258 274 H142 Z" fill="{band}" stroke="{LINE}" stroke-width="5" stroke-linejoin="round"/>'
+        + f'<path d="M168 236 H232 M178 256 H222" stroke="{WHITE}" stroke-width="5" stroke-linecap="round" opacity=".75"/>'
+        + f'<ellipse cx="200" cy="158" rx="74" ry="19" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        + f'<ellipse cx="200" cy="158" rx="58" ry="12" fill="{surface}" stroke="{LINE}" stroke-width="4"/>'
+    )
+    for (x, y) in (seeds or []):
+        out += f'<circle cx="{x}" cy="{y}" r="3.4" fill="{seed_fill}"/>'
+    return out
+
+
+def _bowl(surface, extra=""):
+    """죽·미음 한 그릇 (자체 도형)"""
+    return (
+        f'<path d="M94 238 Q102 320 200 320 Q298 320 306 238 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<ellipse cx="200" cy="238" rx="106" ry="22" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="238" rx="90" ry="15" fill="{surface}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M128 278 Q200 296 272 278" fill="none" stroke="{SOFT}" stroke-width="5" stroke-linecap="round"/>'
+        + extra
+    )
+
+
+def _spoon():
+    return (
+        f'<path d="M322 120 L262 202" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<ellipse cx="250" cy="218" rx="20" ry="12" fill="{WHITE}" stroke="{LINE}" stroke-width="5" transform="rotate(55 250 218)"/>'
+    )
+
+
+def _pot(surface, extra=""):
+    """죽을 끓이는 냄비 (자체 도형)"""
+    return (
+        _steam(170, 230, 136)
+        + f'<rect x="70" y="214" width="38" height="18" rx="9" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        + f'<rect x="292" y="214" width="38" height="18" rx="9" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        + f'<path d="M108 196 H292 V282 Q292 318 256 318 H144 Q108 318 108 282 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        + f'<rect x="100" y="180" width="200" height="26" rx="11" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        + f'<ellipse cx="200" cy="182" rx="82" ry="11" fill="{surface}" stroke="{LINE}" stroke-width="4"/>'
+        + extra
+    )
+
+
+def _almond(x, y, rot=-24, s=1.0):
+    return (
+        f'<ellipse cx="{x}" cy="{y}" rx="{14*s}" ry="{8*s}" fill="{NUT}" stroke="{LINE}" '
+        f'stroke-width="4" transform="rotate({rot} {x} {y})"/>'
+    )
+
+
+def nubahe_pollock_egg():
+    return svg(_oat_cup(WHITE, SAND, "#f0dfae", [(180, 156), (208, 162), (224, 152)], "#d9b554"))
+
+
+def nubahe_beef_seaweed():
+    return svg(_oat_cup(WHITE, SAGE_D, "#d7dfc8", [(184, 158), (212, 152), (222, 164)], "#5d7356"))
+
+
+def nubahe_siraegi_haejang():
+    return svg(_oat_cup(WHITE, BERRY, "#e7c4a9", [(182, 154), (206, 162), (226, 154)], "#a7624e"))
+
+
+def haharak_black_sesame_cup():
+    return svg(_oat_cup(SAND, BLACKSEED, SESAME,
+                        [(176, 156), (190, 162), (204, 152), (218, 160), (230, 154), (196, 150)], "#3d3833"))
+
+
+def haharak_nut_cup():
+    return svg(_oat_cup(SAND, NUT, "#ead9b8", [], LINE) + _almond(186, 156, -22, 0.9) + _almond(214, 162, 18, 0.8)
+               + f'<circle cx="200" cy="150" r="4" fill="{LINE}"/>')
+
+
+def dysphagia_nut_almond():
+    return svg(
+        _steam(150, 196, 176)
+        + _bowl("#f1e4c4", _almond(170, 236, -20, 1.0) + _almond(210, 244, 16, 0.85) + f'<circle cx="236" cy="232" r="4" fill="{LINE}"/>' + f'<circle cx="156" cy="246" r="3.6" fill="{LINE}"/>')
+        + _spoon()
+    )
+
+
+def dysphagia_seafood_shrimp():
+    return svg(
+        _steam(150, 196, 176)
+        + _bowl("#f2e6c9",
+                f'<path d="M164 242 q10 -18 34 -14 q20 4 20 20 q0 12 -14 12 q-10 0 -10 -9 q0 -7 8 -7" fill="none" stroke="{BERRY}" stroke-width="8" stroke-linecap="round"/>'
+                + f'<circle cx="232" cy="232" r="4" fill="{SAGE_D}"/><circle cx="242" cy="244" r="4" fill="{SAGE_D}"/><circle cx="146" cy="236" r="4" fill="{SAGE_D}"/>')
+        + _spoon()
+    )
+
+
+def tarak_black_sesame():
+    return svg(_pot(SESAME, f'<circle cx="176" cy="182" r="3.2" fill="#3d3833"/><circle cx="200" cy="186" r="3.2" fill="#3d3833"/><circle cx="224" cy="180" r="3.2" fill="#3d3833"/>'))
+
+
+def tarak_pumpkin():
+    return svg(_pot(PUMP, f'<ellipse cx="188" cy="182" rx="10" ry="5" fill="#f1dc9d" stroke="{LINE}" stroke-width="3" transform="rotate(-12 188 182)"/><ellipse cx="218" cy="184" rx="10" ry="5" fill="#f1dc9d" stroke="{LINE}" stroke-width="3" transform="rotate(10 218 184)"/>'))
+
+
+def mieum_shiitake():
+    return svg(
+        _steam(160, 212, 172)
+        + _bowl(CREAM,
+                f'<rect x="186" y="226" width="28" height="20" rx="6" fill="{WHITE}" stroke="{LINE}" stroke-width="4"/>'
+                + f'<ellipse cx="200" cy="222" rx="30" ry="13" fill="{MUSH}" stroke="{LINE}" stroke-width="5"/>'
+                + f'<path d="M182 220 q8 -6 16 0 M204 222 q8 -6 16 0" fill="none" stroke="{LINE}" stroke-width="3" stroke-linecap="round"/>'
+                + f'<circle cx="146" cy="236" r="3.6" fill="{SAGE_D}"/><circle cx="252" cy="240" r="3.6" fill="{SAGE_D}"/>')
+        + _spoon()
+    )
+
+
 PRODUCT_ART = {
     "adult-walker": adult_walker,
     "rollator": rollator,
@@ -371,6 +502,16 @@ PRODUCT_ART = {
     "oral-irrigator": oral_irrigator,
     "diaper-sensor": diaper_sensor,
     "non-slip-socks": non_slip_socks,
+    "nubahe-pollock-egg": nubahe_pollock_egg,
+    "nubahe-beef-seaweed": nubahe_beef_seaweed,
+    "nubahe-siraegi-haejang": nubahe_siraegi_haejang,
+    "haharak-black-sesame-cup": haharak_black_sesame_cup,
+    "haharak-nut-cup": haharak_nut_cup,
+    "dysphagia-nut-almond": dysphagia_nut_almond,
+    "dysphagia-seafood-shrimp": dysphagia_seafood_shrimp,
+    "yeongyangmat-black-sesame-tarak": tarak_black_sesame,
+    "yeongyangmat-pumpkin-tarak": tarak_pumpkin,
+    "yeongyangmat-shiitake-mieum": mieum_shiitake,
 }
 
 
@@ -417,6 +558,14 @@ def cat_art(slug):
             f'<rect x="266" y="234" width="70" height="70" rx="6" fill="#e6e1d3" stroke="{LINE}" stroke-width="5"/>'
             f'<path d="M96 304 L266 238 L266 304 Z" fill="{SAGE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
             f'<path d="M100 300 L262 237" stroke="{SAGE_D}" stroke-width="7" stroke-linecap="round"/>'
+        )
+    if slug == "meal":
+        return svg(
+            _steam(158, 204, 172)
+            + _bowl(CREAM,
+                    f'<circle cx="170" cy="234" r="4" fill="{LINE}"/><circle cx="190" cy="242" r="4" fill="{LINE}"/>'
+                    f'<circle cx="212" cy="232" r="4" fill="{LINE}"/><circle cx="232" cy="242" r="4" fill="{LINE}"/>')
+            + _spoon()
         )
     # consult — 두 사람이 앉는 자리와 작은 탁자
     return svg(

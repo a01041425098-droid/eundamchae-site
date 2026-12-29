@@ -1,7 +1,7 @@
 # 은담채 (비공개 미리보기 · noindex, nofollow)
 
-부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목 중심 24품목.
-가격은 전부 '별도 문의 · 급여 적용 여부 확인'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능.
+부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목 중심 24품목과 ㈜푸른가족 식품 10품목.
+가격은 복지용구 '별도 문의 · 급여 적용 여부 확인', 식품 '별도 문의'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능. 식품은 급여 대상 아님.
 문의: 주식회사 세보에너지 · 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1
 
 ## 페이지
@@ -12,6 +12,7 @@
 - 욕실·안전 손잡이: https://a01041425098-droid.github.io/eundamchae-site/c/bathroom.html
 - 배변·간병 케어: https://a01041425098-droid.github.io/eundamchae-site/c/toileting.html
 - 생활·식사 편의: https://a01041425098-droid.github.io/eundamchae-site/c/daily.html
+- 한 끼 돌봄 · 죽·오트밀: https://a01041425098-droid.github.io/eundamchae-site/c/meal.html
 - 보호자 상담·병원 로비 체험: https://a01041425098-droid.github.io/eundamchae-site/c/consult.html
 - 성인용보행기 (실버카형): https://a01041425098-droid.github.io/eundamchae-site/p/adult-walker.html
 - 성인용보행기 (4륜 롤레이터형): https://a01041425098-droid.github.io/eundamchae-site/p/rollator.html
@@ -37,3 +38,13 @@
 - 구강세척기 (마우스피스형): https://a01041425098-droid.github.io/eundamchae-site/p/oral-irrigator.html
 - 기저귀센서: https://a01041425098-droid.github.io/eundamchae-site/p/diaper-sensor.html
 - 미끄럼방지 양말: https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-socks.html
+- NUBAHE 오트밀 황태계란: https://a01041425098-droid.github.io/eundamchae-site/p/nubahe-pollock-egg.html
+- NUBAHE 오트밀 소고기미역: https://a01041425098-droid.github.io/eundamchae-site/p/nubahe-beef-seaweed.html
+- NUBAHE 오트밀 시래기해장: https://a01041425098-droid.github.io/eundamchae-site/p/nubahe-siraegi-haejang.html
+- 하하락 검은깨 영양컵죽: https://a01041425098-droid.github.io/eundamchae-site/p/haharak-black-sesame-cup.html
+- 하하락 견과류 영양컵죽: https://a01041425098-droid.github.io/eundamchae-site/p/haharak-nut-cup.html
+- 연하도움식 견과아몬드: https://a01041425098-droid.github.io/eundamchae-site/p/dysphagia-nut-almond.html
+- 연하도움식 해물새우: https://a01041425098-droid.github.io/eundamchae-site/p/dysphagia-seafood-shrimp.html
+- 영양맛죽 검은깨 타락죽: https://a01041425098-droid.github.io/eundamchae-site/p/yeongyangmat-black-sesame-tarak.html
+- 영양맛죽 호박 타락죽: https://a01041425098-droid.github.io/eundamchae-site/p/yeongyangmat-pumpkin-tarak.html
+- 영양맛죽 표고버섯 미음(스프): https://a01041425098-droid.github.io/eundamchae-site/p/yeongyangmat-shiitake-mieum.html

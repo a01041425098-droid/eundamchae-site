@@ -28,6 +28,20 @@ BIZNO = SITE["bizno"]
 
 DATE_NOTE = "2026년 9월 기준"
 PRICE_LINE = "별도 문의 · 급여 적용 여부 확인"
+FOOD_PRICE_LINE = "별도 문의"
+
+
+def is_food(p):
+    """식품(한 끼 돌봄) 분류 여부 — 복지용구와 표기·문구를 나눈다."""
+    return CAT[p["cat"]].get("group") == "food"
+
+
+def price_line(p):
+    return FOOD_PRICE_LINE if is_food(p) else PRICE_LINE
+
+
+def kind_of(p):
+    return p.get("kind") or p.get("gosi", "")
 
 CHECKLIST = [
     "어르신이 장기요양 인정을 받으셨는지 확인하세요. 인정서에 적힌 등급을 함께 봅니다.",
@@ -247,7 +261,7 @@ def pcard(p, rel, show_cat=True):
     {cat_html}
     <strong class="pcard-name">{esc(p["name"])}</strong>
     <span class="pcard-card">{esc(p["card"])}</span>
-    <span class="pcard-price">{PRICE_LINE}</span>
+    <span class="pcard-price">{price_line(p)}</span>
     <span class="pcard-more">자세히 보기 →</span>
   </span>
 </a>'''
@@ -262,6 +276,8 @@ def checklist_html():
 
 def build_home():
     rel = ""
+    n_food = sum(1 for p in PRODUCTS if is_food(p))
+    n_gosi = len(PRODUCTS) - n_food
     featured = [p for p in PRODUCTS if p.get("featured")][:6]
     if len(featured) < 6:
         for p in PRODUCTS:
@@ -376,6 +392,7 @@ def build_home():
           <tr><td>복지용구 급여 품목</td><td>보행기·지팡이·전동침대·욕창예방매트리스·안전손잡이 등 고시 품목 25종</td><td>고시 품목 이름과 사용 기간·수량을 그대로 적고, 급여 적용 여부는 상담 때 확인</td></tr>
           <tr><td>비급여 의료기기</td><td>수동휠체어·전동침대·욕창예방매트리스·방석 등 의료기기 1~2등급</td><td>제품별 허가 등급과 상담 시 확인 사항 안내</td></tr>
           <tr><td>비급여 생활용품</td><td>성인용 기저귀, 방수요·방수패드 등</td><td>급여 대상이 아님을 먼저 적고, 소비자 가격으로 별도 안내</td></tr>
+          <tr><td>식품 (죽·오트밀)</td><td>㈜푸른가족의 죽·오트밀·연하도움식 완제품</td><td>식품은 복지용구 급여(공단 청구) 대상이 아님을 먼저 적고, 완제품 포장 그대로 재판매(소분·재포장 없음), 가격은 별도 문의</td></tr>
         </tbody>
       </table>
     </div>
@@ -409,7 +426,7 @@ def build_home():
 </section>
 '''
     title = "은담채 | 부모님 돌봄 복지용구·생활 안전용품 — 먼저 보고 편하게 고르세요"
-    desc = "어르신과 보호자를 위한 이동·욕실·침실·배변 보조용품 24종을 고시 품목 기준으로 정리했습니다. 장기요양 급여 확인 4줄과 보호자·병원 로비체험 상담 안내."
+    desc = f"어르신과 보호자를 위한 이동·욕실·침실·배변 보조용품 {n_gosi}종과 ㈜푸른가족 한 끼 죽·오트밀 {n_food}종을 정리했습니다. 장기요양 급여 확인 4줄과 보호자·병원 로비체험 상담 안내."
     write("index.html", page(rel, title, desc, "index.html", body, "home", jsonld(faq_ld)))
 
 
@@ -435,7 +452,7 @@ def build_shop():
   <div class="wrap">
     <nav class="crumb" aria-label="위치"><a href="../index.html">홈</a><span>&gt;</span>전체 품목</nav>
     <h1>전체 품목</h1>
-    <p class="desc">고시 품목 기준으로 정리한 {len(PRODUCTS)}개 품목입니다. 쓰시는 곳에 맞는 이름으로 찾아보시고, 가격은 모두 ‘{PRICE_LINE}’으로 적어 두었습니다.</p>
+    <p class="desc">고시 품목과 식품을 함께 정리한 {len(PRODUCTS)}개 품목입니다. 쓰시는 곳에 맞는 이름으로 찾아보시고, 복지용구는 ‘{PRICE_LINE}’, 식품은 ‘{FOOD_PRICE_LINE}’으로 적어 두었습니다.</p>
   </div>
 </div>
 <section class="sec" style="padding-top:34px">
@@ -456,7 +473,7 @@ def build_shop():
 </section>
 '''
     write("shop/index.html", page(rel, "전체 품목 | 은담채",
-          f"은담채 전체 {len(PRODUCTS)}품목 — 이동·보행, 침실, 욕실, 배변·간병, 생활 편의. 가격은 별도 문의 · 급여 적용 여부 확인.",
+          f"은담채 전체 {len(PRODUCTS)}품목 — " + ", ".join(c["short"] for c in CATS if c["slug"] != "consult") + ". 복지용구는 별도 문의 · 급여 적용 여부 확인, 식품은 별도 문의.",
           "shop/index.html", body, "shop", jsonld(ld)))
 
 
@@ -468,6 +485,13 @@ def build_category(c):
     if slug == "consult":
         return build_consult(c)
     prods = CAT_PRODUCTS[slug]
+    if c.get("group") == "food":
+        cat_note = ('<p class="note" style="margin-top:24px"><strong>안내</strong> · 이 분류의 식품은 모두 ‘' + FOOD_PRICE_LINE + '’로 표시합니다. '
+                    '㈜푸른가족의 완제품 포장 그대로 재판매하며, 소분·재포장은 하지 않습니다. '
+                    '식품은 장기요양 복지용구 급여(공단 청구) 대상이 아닙니다.</p>')
+    else:
+        cat_note = ('<p class="note" style="margin-top:24px"><strong>안내</strong> · 이 분류의 품목은 모두 ‘' + PRICE_LINE + '’으로 표시합니다. '
+                    '장기요양 복지용구 급여는 공단 지정 복지용구사업소에서만 이용하실 수 있으며, 은담채는 상담 때 급여 적용 여부를 함께 확인해 드립니다.</p>')
     cards = "\n".join(pcard(p, rel, show_cat=False) for p in prods)
     others = "".join(
         f'<a class="fchip" href="{o["slug"]}.html">{esc(o["name"])}</a>'
@@ -496,7 +520,7 @@ def build_category(c):
       <h2 style="font-size:24px;margin-bottom:14px">다른 품목도 둘러보세요</h2>
       <div class="filter-bar" style="padding-bottom:0">{others}</div>
     </div>
-    <p class="note" style="margin-top:24px"><strong>안내</strong> · 이 분류의 품목은 모두 ‘{PRICE_LINE}’으로 표시합니다. 장기요양 복지용구 급여는 공단 지정 복지용구사업소에서만 이용하실 수 있으며, 은담채는 상담 때 급여 적용 여부를 함께 확인해 드립니다.</p>
+    {cat_note}
   </div>
 </section>
 '''
@@ -603,8 +627,18 @@ def build_product(p):
     rel_prods = (related + others)[:3]
     rel_html = "\n".join(pcard(q, rel) for q in rel_prods)
     mail_sub = urllib.parse.quote(f"[은담채 문의] {p['name']}")
-    mail_body = urllib.parse.quote(
-        f"안녕하세요. 은담채 품목 문의드립니다.\n\n- 품목: {p['name']}\n- 어르신 키와 체격: \n- 쓰실 곳: \n- 급여 적용 여부 확인 희망: 예/아니오\n\n답변 부탁드립니다.")
+    if is_food(p):
+        price_hint = "식품은 장기요양 복지용구 급여(공단 청구) 대상이 아닙니다. 가격과 배송 조건은 상담 때 함께 확인해 드립니다."
+        sub_line = "이 페이지는 상품 정보 안내용 미리보기이며, 주문과 결제는 아직 받지 않습니다. 이 품목은 식품(완제품 포장 그대로 재판매)이며, 장기요양 복지용구 급여 대상이 아닙니다."
+        note_line = "위 내용은 ㈜푸른가족이 보내온 제품 기술서·제품사양서의 표기와 공개 자료를 바탕으로 정리했습니다. 원재료와 영양 정보는 상담 때 제품 표시를 함께 확인해 주세요. 이 페이지는 상품 정보 안내이며, 어떤 결과도 약속하지 않습니다."
+        mail_body = urllib.parse.quote(
+            f"안녕하세요. 은담채 품목 문의드립니다.\n\n- 품목: {p['name']}\n- 찾으시는 포장 단위: \n- 배송지 지역: \n- 문의 내용: \n\n답변 부탁드립니다.")
+    else:
+        price_hint = "장기요양 복지용구 급여는 공단이 지정한 복지용구사업소에서만 이용하실 수 있습니다. 급여 적용 여부와 가격은 상담 때 함께 확인해 드립니다."
+        sub_line = f"이 페이지는 상품 정보 안내용 미리보기이며, 주문과 결제는 아직 받지 않습니다. 품목명 ‘{esc(p['gosi'])}’은 장기요양 복지용구 고시 기준으로 적었습니다."
+        note_line = f"위 내용은 {DATE_NOTE} 장기요양 복지용구 고시(보건복지부 고시 제2026-180호)와 공개 자료를 바탕으로 정리했습니다. 제품마다 등급과 허가 사항이 다르므로 상담 때 제품 표시를 함께 확인해 주세요. 이 페이지는 상품 정보 안내이며, 어떤 결과도 약속하지 않습니다."
+        mail_body = urllib.parse.quote(
+            f"안녕하세요. 은담채 품목 문의드립니다.\n\n- 품목: {p['name']}\n- 어르신 키와 체격: \n- 쓰실 곳: \n- 급여 적용 여부 확인 희망: 예/아니오\n\n답변 부탁드립니다.")
     ld = {"@context": "https://schema.org", "@graph": [
         crumb_node([("홈", "index.html"), ("전체 품목", "shop/index.html"), (c["name"], f"c/{c['slug']}.html"),
                     (p["name"], f"p/{p['slug']}.html")]),
@@ -623,14 +657,14 @@ def build_product(p):
       <p class="tagline">{esc(p["card"])}</p>
       <div class="price-box">
         <div class="label">가격 안내</div>
-        <div class="price">{PRICE_LINE}</div>
-        <p class="hint">장기요양 복지용구 급여는 공단이 지정한 복지용구사업소에서만 이용하실 수 있습니다. 급여 적용 여부와 가격은 상담 때 함께 확인해 드립니다.</p>
+        <div class="price">{price_line(p)}</div>
+        <p class="hint">{price_hint}</p>
       </div>
       <div class="btn-row">
         <a class="btn btn-sage" href="tel:{TEL}">{TEL_SVG} 전화 상담 {TEL}</a>
         <a class="btn btn-line" href="mailto:{EMAIL}?subject={mail_sub}&amp;body={mail_body}">이메일로 문의</a>
       </div>
-      <p class="product-sub">이 페이지는 상품 정보 안내용 미리보기이며, 주문과 결제는 아직 받지 않습니다. 품목명 ‘{esc(p["gosi"])}’은 장기요양 복지용구 고시 기준으로 적었습니다.</p>
+      <p class="product-sub">{sub_line}</p>
     </div>
   </div>
 
@@ -648,7 +682,7 @@ def build_product(p):
       <table class="spec-table"><tbody>{specs}</tbody></table>
       <h3 style="font-size:20px;margin-top:30px">고르시기 전에 확인하세요</h3>
       <ul class="check-list">{checks}</ul>
-      <p class="note" style="margin-top:20px">위 내용은 {DATE_NOTE} 장기요양 복지용구 고시(보건복지부 고시 제2026-180호)와 공개 자료를 바탕으로 정리했습니다. 제품마다 등급과 허가 사항이 다르므로 상담 때 제품 표시를 함께 확인해 주세요. 이 페이지는 상품 정보 안내이며, 어떤 결과도 약속하지 않습니다.</p>
+      <p class="note" style="margin-top:20px">{note_line}</p>
     </div>
   </div>
 
@@ -661,7 +695,7 @@ def build_product(p):
 </div>
 '''
     write(f"p/{p['slug']}.html", page(rel, f"{p['name']} | 은담채",
-                                      f"{p['name']} — {p['card']}. {p['gosi']}. 가격은 {PRICE_LINE}.",
+                                      f"{p['name']} — {p['card']}. {kind_of(p)}. 가격은 {price_line(p)}.",
                                       f"p/{p['slug']}.html", body, f"cat:{c['slug']}", jsonld(ld)))
 
 
@@ -677,9 +711,11 @@ def build_misc():
     write("sitemap.xml", "\n".join(sitemap) + "\n")
     write("robots.txt", "User-agent: *\nDisallow: /\n")
     write(".nojekyll", "")
+    n_food = sum(1 for p in PRODUCTS if is_food(p))
+    n_gosi = len(PRODUCTS) - n_food
     lines = ["# 은담채 (비공개 미리보기 · noindex, nofollow)", "",
-             "부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목 중심 24품목.",
-             "가격은 전부 '별도 문의 · 급여 적용 여부 확인'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능.",
+             f"부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목 중심 {n_gosi}품목과 ㈜푸른가족 식품 {n_food}품목.",
+             "가격은 복지용구 '별도 문의 · 급여 적용 여부 확인', 식품 '별도 문의'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능. 식품은 급여 대상 아님.",
              f"문의: {COMPANY} · {TEL} · {EMAIL} · {ADDR}", "",
              "## 페이지", "- 홈: " + BASE + "index.html", "- 전체 품목: " + BASE + "shop/index.html"]
     for c in CATS:
