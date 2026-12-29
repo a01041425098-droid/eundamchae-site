@@ -1,0 +1,39 @@
+# 은담채 (비공개 미리보기 · noindex, nofollow)
+
+부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목 중심 24품목.
+가격은 전부 '별도 문의 · 급여 적용 여부 확인'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능.
+문의: 주식회사 세보에너지 · 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1
+
+## 페이지
+- 홈: https://a01041425098-droid.github.io/eundamchae-site/index.html
+- 전체 품목: https://a01041425098-droid.github.io/eundamchae-site/shop/index.html
+- 이동·보행 보조: https://a01041425098-droid.github.io/eundamchae-site/c/mobility.html
+- 침실·욕창 예방: https://a01041425098-droid.github.io/eundamchae-site/c/bedroom.html
+- 욕실·안전 손잡이: https://a01041425098-droid.github.io/eundamchae-site/c/bathroom.html
+- 배변·간병 케어: https://a01041425098-droid.github.io/eundamchae-site/c/toileting.html
+- 생활·식사 편의: https://a01041425098-droid.github.io/eundamchae-site/c/daily.html
+- 보호자 상담·병원 로비 체험: https://a01041425098-droid.github.io/eundamchae-site/c/consult.html
+- 성인용보행기 (실버카형): https://a01041425098-droid.github.io/eundamchae-site/p/adult-walker.html
+- 성인용보행기 (4륜 롤레이터형): https://a01041425098-droid.github.io/eundamchae-site/p/rollator.html
+- 지팡이 (일자형): https://a01041425098-droid.github.io/eundamchae-site/p/cane.html
+- 사발형 지팡이 (4발): https://a01041425098-droid.github.io/eundamchae-site/p/quad-cane.html
+- 수동휠체어: https://a01041425098-droid.github.io/eundamchae-site/p/manual-wheelchair.html
+- 전동침대 (대여): https://a01041425098-droid.github.io/eundamchae-site/p/electric-bed.html
+- 수동침대 (대여): https://a01041425098-droid.github.io/eundamchae-site/p/manual-bed.html
+- 욕창예방매트리스 (교대부양형): https://a01041425098-droid.github.io/eundamchae-site/p/pressure-mattress.html
+- 욕창예방방석: https://a01041425098-droid.github.io/eundamchae-site/p/pressure-cushion.html
+- 자세변환용구: https://a01041425098-droid.github.io/eundamchae-site/p/positioning-aid.html
+- 안전손잡이 (벽면 설치형): https://a01041425098-droid.github.io/eundamchae-site/p/safety-handle.html
+- 무타공 안전손잡이 (흡착 레버형): https://a01041425098-droid.github.io/eundamchae-site/p/no-drill-handle.html
+- 목욕의자 (등받이형): https://a01041425098-droid.github.io/eundamchae-site/p/bath-chair.html
+- 미끄럼방지 매트: https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-mat.html
+- 이동욕조 (대여): https://a01041425098-droid.github.io/eundamchae-site/p/mobile-bath.html
+- 이동변기: https://a01041425098-droid.github.io/eundamchae-site/p/commode-chair.html
+- 요실금팬티: https://a01041425098-droid.github.io/eundamchae-site/p/incontinence-panty.html
+- 배회감지기 (태그형): https://a01041425098-droid.github.io/eundamchae-site/p/wandering-sensor.html
+- 성인용 기저귀 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/adult-diaper.html
+- 방수요·방수패드 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/waterproof-pad.html
+- 경사로 (실내용): https://a01041425098-droid.github.io/eundamchae-site/p/indoor-ramp.html
+- 구강세척기 (마우스피스형): https://a01041425098-droid.github.io/eundamchae-site/p/oral-irrigator.html
+- 기저귀센서: https://a01041425098-droid.github.io/eundamchae-site/p/diaper-sensor.html
+- 미끄럼방지 양말: https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-socks.html
