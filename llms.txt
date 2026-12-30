@@ -1,6 +1,6 @@
 # 은담채 (비공개 미리보기 · noindex, nofollow)
 
-부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목 중심 24품목과 ㈜푸른가족 식품 10품목.
+부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목과 생활·의료기기 54품목, ㈜푸른가족 식품 10품목.
 가격은 복지용구 '별도 문의 · 급여 적용 여부 확인', 식품 '별도 문의'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능. 식품은 급여 대상 아님.
 문의: 주식회사 세보에너지 · 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1
 
@@ -48,3 +48,33 @@
 - 영양맛죽 검은깨 타락죽: https://a01041425098-droid.github.io/eundamchae-site/p/yeongyangmat-black-sesame-tarak.html
 - 영양맛죽 호박 타락죽: https://a01041425098-droid.github.io/eundamchae-site/p/yeongyangmat-pumpkin-tarak.html
 - 영양맛죽 표고버섯 미음(스프): https://a01041425098-droid.github.io/eundamchae-site/p/yeongyangmat-shiitake-mieum.html
+- 성인용보행기 (전방형 워커): https://a01041425098-droid.github.io/eundamchae-site/p/walker-forward.html
+- 성인용보행기 (3륜 보행기): https://a01041425098-droid.github.io/eundamchae-site/p/rollator-three-wheel.html
+- 지팡이 (접이식): https://a01041425098-droid.github.io/eundamchae-site/p/cane-folding.html
+- 지팡이 겸 간이 의자 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/cane-seat.html
+- 수동휠체어 (경량 이동형): https://a01041425098-droid.github.io/eundamchae-site/p/wheelchair-lightweight.html
+- 전동휠체어 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/power-wheelchair.html
+- 침대 난간 (침대 옆 안전 가드): https://a01041425098-droid.github.io/eundamchae-site/p/bed-rail.html
+- 자세변환용구 (체위변경 보조벨트): https://a01041425098-droid.github.io/eundamchae-site/p/positioning-belt.html
+- 욕창예방매트리스 (정적형·거품형): https://a01041425098-droid.github.io/eundamchae-site/p/pressure-mattress-static.html
+- 방수 침대커버 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/waterproof-bed-cover.html
+- 낙상 알림 매트 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/fall-alarm-mat.html
+- 안전손잡이 (욕조 걸침형): https://a01041425098-droid.github.io/eundamchae-site/p/tub-grab-handle.html
+- 미끄럼방지 액 (바닥 코팅제): https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-liquid.html
+- 목욕의자 (욕조 걸침형 배스보드): https://a01041425098-droid.github.io/eundamchae-site/p/bath-board.html
+- 목욕의자 (회전식 샤워 의자): https://a01041425098-droid.github.io/eundamchae-site/p/shower-chair-swivel.html
+- 안전손잡이 (바닥 고정 스탠드형): https://a01041425098-droid.github.io/eundamchae-site/p/floor-grab-bar.html
+- 이동변기 (등받이형): https://a01041425098-droid.github.io/eundamchae-site/p/commode-backrest.html
+- 변기 안전 프레임 (기립 보조): https://a01041425098-droid.github.io/eundamchae-site/p/toilet-safety-frame.html
+- 간이변기 (침대용): https://a01041425098-droid.github.io/eundamchae-site/p/bedpan.html
+- 휴대용 소변기 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/urinal-portable.html
+- 성인용 기저귀 (밤용·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/adult-diaper-night.html
+- 일회용 방수패드 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/disposable-pad.html
+- 가정용 전자 혈압계 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/blood-pressure-monitor.html
+- 전자 체온계 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/thermometer.html
+- 네블라이저 (가정용 분무기, 비급여): https://a01041425098-droid.github.io/eundamchae-site/p/nebulizer.html
+- 손가락 산소포화도 측정기 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/pulse-oximeter.html
+- 식사 보조 그립 식기 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/tableware-grip.html
+- 미끄럼방지 테이프: https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-tape.html
+- 요일별 약통 (약 보관함, 비급여): https://a01041425098-droid.github.io/eundamchae-site/p/pill-box.html
+- 큰 글씨 시계 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/big-clock.html

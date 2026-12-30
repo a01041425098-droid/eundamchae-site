@@ -477,6 +477,415 @@ def mieum_shiitake():
     )
 
 
+# ------------------------------------------------ 2026-12-30 (1회차) 소싱 30종
+
+def walker_forward():
+    return svg(
+        f'<path d="M124 130 H276" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M124 130 L100 120 M276 130 L300 120" stroke="{LINE}" stroke-width="10" stroke-linecap="round"/>'
+        f'<circle cx="98" cy="119" r="7" fill="{SAGE_D}"/><circle cx="302" cy="119" r="7" fill="{SAGE_D}"/>'
+        f'<path d="M130 130 L140 300 M270 130 L260 300 M152 130 L162 300 M248 130 L238 300" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'<path d="M136 224 H264" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M132 302 h16 M154 302 h16 M230 302 h16 M252 302 h16" stroke="{LINE}" stroke-width="11" stroke-linecap="round"/>'
+    )
+
+
+def rollator_three_wheel():
+    return svg(
+        f'<path d="M112 124 H288" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<rect x="92" y="110" width="42" height="22" rx="11" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="266" y="110" width="42" height="22" rx="11" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M160 128 L200 232 V306" stroke="{LINE}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
+        f'<path d="M240 128 L200 232" stroke="{LINE}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
+        f'<path d="M160 128 L136 300 M240 128 L264 300" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'<rect x="150" y="206" width="100" height="20" rx="9" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'{_wheel(200, 322, 17, 5)}'
+        f'{_wheel(134, 314, 19, 5)}'
+        f'{_wheel(266, 314, 19, 5)}'
+    )
+
+
+def cane_folding():
+    return svg(
+        f'<rect x="144" y="92" width="112" height="26" rx="13" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="188" y="118" width="24" height="176" rx="10" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M188 170 H212 M188 228 H212" stroke="{SOFT}" stroke-width="4"/>'
+        f'<circle cx="200" cy="170" r="4" fill="{SAGE_D}"/><circle cx="200" cy="228" r="4" fill="{SAGE_D}"/>'
+        f'<path d="M192 294 V304" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<rect x="186" y="300" width="28" height="20" rx="8" fill="{LINE}"/>'
+        f'<path d="M214 198 l16 -12" stroke="{SAGE_D}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def cane_seat():
+    return svg(
+        f'<rect x="150" y="84" width="100" height="24" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="190" y="108" width="20" height="96" rx="8" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="222" rx="70" ry="18" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M150 236 L136 314 M250 236 L264 314 M200 240 V314" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<circle cx="136" cy="316" r="8" fill="{LINE}"/><circle cx="264" cy="316" r="8" fill="{LINE}"/><circle cx="200" cy="316" r="8" fill="{LINE}"/>'
+        f'<path d="M160 222 H240" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def wheelchair_lightweight():
+    return svg(
+        f'<circle cx="250" cy="254" r="60" fill="none" stroke="{LINE}" stroke-width="8"/>'
+        f'<circle cx="250" cy="254" r="50" fill="none" stroke="{SOFT}" stroke-width="4"/>'
+        f'<path d="M250 194 V314 M190 254 H310" stroke="{SOFT}" stroke-width="4"/>'
+        f'<circle cx="250" cy="254" r="9" fill="{LINE}"/>'
+        f'<rect x="116" y="206" width="108" height="18" rx="8" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="108" y="112" width="18" height="100" rx="8" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M112 116 L94 104" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<circle cx="92" cy="103" r="7" fill="{SAGE_D}"/>'
+        f'<path d="M120 224 L120 290" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'{_wheel(124, 304, 16, 5)}'
+        f'<path d="M130 246 L86 284 H62" stroke="{LINE}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
+        f'<path d="M86 284 v8 M62 284 v8" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def power_wheelchair():
+    return svg(
+        f'{_wheel(128, 292, 44, 10)}{_wheel(272, 292, 44, 10)}'
+        f'<rect x="132" y="190" width="136" height="50" rx="18" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="120" y="110" width="40" height="110" rx="16" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="112" y="94" width="56" height="24" rx="12" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="222" y="182" width="62" height="16" rx="8" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M268 190 V160" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'<circle cx="268" cy="152" r="10" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="152" y="238" width="96" height="30" rx="9" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M168 252 H206 M214 252 H232" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M128 248 Q200 286 272 248" stroke="{LINE}" stroke-width="5" fill="none" stroke-linecap="round"/>'
+    )
+
+
+def bed_rail():
+    return svg(
+        f'<path d="M86 288 V322 M314 288 V322" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<rect x="66" y="238" width="268" height="52" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="80" y="220" width="240" height="22" rx="10" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M118 220 V150 Q118 130 138 130 H264 Q284 130 284 150 V220" fill="none" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<path d="M150 136 V214 M200 136 V214 M250 136 V214" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<rect x="106" y="256" width="188" height="18" rx="9" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def positioning_belt():
+    curve = "M112 258 Q112 150 200 150 Q288 150 288 258"
+    return svg(
+        f'<path d="{curve}" fill="none" stroke="{LINE}" stroke-width="42" stroke-linecap="round"/>'
+        f'<path d="{curve}" fill="none" stroke="{SAGE}" stroke-width="30" stroke-linecap="round"/>'
+        f'<path d="{curve}" fill="none" stroke="{SOFT}" stroke-width="4" stroke-dasharray="10 12"/>'
+        f'<circle cx="200" cy="250" r="18" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="200" cy="250" r="6" fill="{LINE}"/>'
+        f'<rect x="76" y="244" width="34" height="56" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="290" y="244" width="34" height="56" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M86 272 H100 M300 272 H314" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def pressure_mattress_static():
+    bumps = " ".join(["q9 -24 18 0"] * 13)
+    return svg(
+        f'<path d="M62 302 H338 M84 302 V326 M316 302 V326" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<rect x="70" y="186" width="260" height="100" rx="16" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M84 206 {bumps}" fill="none" stroke="{LINE}" stroke-width="5" stroke-linejoin="round"/>'
+        f'<path d="M70 246 H330" stroke="{SOFT}" stroke-width="4"/>'
+        f'<circle cx="100" cy="266" r="5" fill="{SOFT}"/><circle cx="150" cy="266" r="5" fill="{SOFT}"/>'
+        f'<circle cx="200" cy="266" r="5" fill="{SOFT}"/><circle cx="250" cy="266" r="5" fill="{SOFT}"/>'
+        f'<circle cx="300" cy="266" r="5" fill="{SOFT}"/>'
+    )
+
+
+def waterproof_bed_cover():
+    return svg(
+        f'<path d="M96 288 V322 M304 288 V322" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<rect x="80" y="238" width="240" height="56" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="80" y="220" width="240" height="30" rx="13" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M84 220 Q200 180 316 220 L300 250 H100 Z" fill="{SAGE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<path d="M140 218 Q200 198 260 218" fill="none" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        + _drop(122, 92, 0.9) + _drop(180, 74, 1.0) + _drop(244, 94, 0.8)
+        + f'<ellipse cx="140" cy="204" rx="24" ry="6" fill="{WATER}" opacity=".7"/>'
+    )
+
+
+def fall_alarm_mat():
+    dots = "".join(
+        f'<circle cx="{x}" cy="{y}" r="4" fill="{SOFT}"/>'
+        for y in (282, 298) for x in (100, 124, 148)
+    )
+    return svg(
+        f'<rect x="72" y="258" width="256" height="62" rx="16" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="88" y="270" width="224" height="38" rx="10" fill="none" stroke="{SOFT}" stroke-width="4" stroke-dasharray="8 8"/>'
+        + dots
+        + f'<rect x="168" y="196" width="64" height="50" rx="12" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="200" cy="222" r="9" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M152 188 a50 50 0 0 1 96 0" fill="none" stroke="{SAGE_D}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M134 168 a76 76 0 0 1 132 0" fill="none" stroke="{SOFT}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M200 246 V258" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+    )
+
+
+def tub_grab_handle():
+    return svg(
+        f'<path d="M70 244 H330" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M82 244 V292 Q82 320 112 320 H288 Q318 320 318 292 V244" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M100 280 q22 -10 44 0 t44 0 t44 0 t44 0" fill="none" stroke="{WATER}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M124 244 V150 Q124 128 146 128 H254 Q276 128 276 150 V244" fill="none" stroke="{LINE}" stroke-width="11" stroke-linecap="round"/>'
+        f'<path d="M124 244 V150 Q124 128 146 128 H254 Q276 128 276 150 V244" fill="none" stroke="{SAGE_D}" stroke-width="3" stroke-linecap="round"/>'
+        f'<rect x="104" y="226" width="40" height="30" rx="10" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="256" y="226" width="40" height="30" rx="10" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="332" cy="232" r="9" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def non_slip_liquid():
+    dots = "".join(
+        f'<circle cx="{x}" cy="{y}" r="4" fill="{SAGE_D}"/>'
+        for y in (304, 318) for x in range(80, 330, 24)
+    )
+    return svg(
+        f'<path d="M60 292 H340" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        + dots
+        + f'<rect x="190" y="112" width="56" height="40" rx="10" fill="{SAGE_D}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="152" y="148" width="132" height="144" rx="20" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="168" y="188" width="100" height="70" rx="10" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        f'<circle cx="190" cy="210" r="4" fill="{LINE}"/><circle cx="214" cy="210" r="4" fill="{LINE}"/><circle cx="238" cy="210" r="4" fill="{LINE}"/>'
+        f'<circle cx="202" cy="238" r="4" fill="{LINE}"/><circle cx="226" cy="238" r="4" fill="{LINE}"/>'
+        f'<path d="M176 164 H260" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def bath_board():
+    holes = "".join(f'<circle cx="{x}" cy="246" r="4.5" fill="{LINE}"/>' for x in (132, 166, 200, 234, 268))
+    return svg(
+        f'<path d="M78 252 V292 Q78 320 108 320 H292 Q322 320 322 292 V252" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M98 286 q22 -10 44 0 t44 0 t44 0 t44 0" fill="none" stroke="{WATER}" stroke-width="5" stroke-linecap="round"/>'
+        f'<rect x="92" y="234" width="216" height="22" rx="10" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M100 252 V264 M300 252 V264" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        + holes
+        + f'<path d="M104 243 H124 M276 243 H296" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def shower_chair_swivel():
+    return svg(
+        f'<path d="M116 178 a92 36 0 0 1 66 -48" fill="none" stroke="{SAGE_D}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M170 114 l10 18 l-20 0 z" fill="{SAGE_D}"/>'
+        f'<ellipse cx="200" cy="200" rx="86" ry="28" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="196" rx="60" ry="16" fill="none" stroke="{SOFT}" stroke-width="4"/>'
+        f'<rect x="182" y="226" width="36" height="60" rx="10" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="158" y="252" width="84" height="14" rx="7" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<ellipse cx="200" cy="300" rx="62" ry="14" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        + _drop(304, 112, 0.8) + _drop(84, 132, 0.7)
+    )
+
+
+def floor_grab_bar():
+    return svg(
+        f'<ellipse cx="200" cy="300" rx="76" ry="18" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="296" rx="52" ry="11" fill="{WHITE}" stroke="{SOFT}" stroke-width="4"/>'
+        f'<rect x="186" y="136" width="28" height="164" rx="12" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="140" rx="46" ry="34" fill="none" stroke="{LINE}" stroke-width="9"/>'
+        f'<ellipse cx="200" cy="140" rx="46" ry="34" fill="none" stroke="{SAGE_D}" stroke-width="3"/>'
+        f'<path d="M176 200 H224" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+    )
+
+
+def commode_backrest():
+    return svg(
+        f'<rect x="130" y="70" width="140" height="122" rx="18" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M158 96 H242 M158 118 H242" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="160" y="204" width="80" height="58" rx="10" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="112" y="190" width="176" height="30" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="205" rx="34" ry="9" fill="{BG}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="88" y="164" width="28" height="14" rx="7" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="284" y="164" width="28" height="14" rx="7" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M126 220 L114 314 M274 220 L286 314" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'{_wheel(114, 320, 11, 4)}{_wheel(286, 320, 11, 4)}'
+    )
+
+
+def toilet_safety_frame():
+    return svg(
+        f'<rect x="152" y="92" width="96" height="66" rx="12" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M200 158 V212" stroke="{LINE}" stroke-width="10" stroke-linecap="round"/>'
+        f'<ellipse cx="200" cy="238" rx="58" ry="26" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="236" rx="38" ry="15" fill="{BG}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M170 260 Q200 292 230 260" fill="none" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M108 318 V178 Q108 162 124 162 H276 Q292 162 292 178 V318" fill="none" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<rect x="88" y="152" width="52" height="18" rx="9" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="260" y="152" width="52" height="18" rx="9" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def bedpan():
+    return svg(
+        f'<path d="M96 224 Q104 300 200 300 Q296 300 304 224 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<ellipse cx="200" cy="224" rx="104" ry="30" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="224" rx="72" ry="18" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M112 262 Q200 288 288 262" fill="none" stroke="{SOFT}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M292 216 q28 -6 32 -26" fill="none" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+    )
+
+
+def urinal_portable():
+    return svg(
+        f'<path d="M248 232 q44 6 40 56 q-2 22 -28 24" fill="none" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M152 196 V300 Q152 328 180 328 H220 Q248 328 248 300 V196 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<ellipse cx="200" cy="196" rx="48" ry="14" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="196" rx="28" ry="7" fill="{BG}" stroke="{LINE}" stroke-width="4"/>'
+        f'<rect x="158" y="106" width="84" height="24" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M178 174 q22 -20 44 0" fill="none" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M172 250 H200 M172 272 H200 M172 294 H228" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def adult_diaper_night():
+    return svg(
+        f'<circle cx="298" cy="118" r="18" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        f'<circle cx="306" cy="112" r="15" fill="{BG}"/>'
+        f'<rect x="118" y="130" width="164" height="32" rx="10" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M120 162 L280 162 L270 286 Q200 310 130 286 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<rect x="158" y="184" width="84" height="106" rx="20" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M178 210 H222 M178 232 H222 M178 254 H222" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="94" y="158" width="30" height="22" rx="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="276" y="158" width="30" height="22" rx="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def disposable_pad():
+    return svg(
+        f'<rect x="92" y="238" width="232" height="66" rx="14" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="86" y="212" width="232" height="66" rx="14" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="80" y="184" width="232" height="66" rx="14" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="98" y="200" width="196" height="34" rx="8" fill="none" stroke="{SOFT}" stroke-width="4" stroke-dasharray="8 8"/>'
+        f'<path d="M272 184 L318 148 L338 176 L292 210 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        + _drop(316, 116, 0.8)
+    )
+
+
+def blood_pressure_monitor():
+    return svg(
+        f'<rect x="68" y="104" width="122" height="66" rx="16" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="84" y="120" width="90" height="34" rx="8" fill="none" stroke="{SOFT}" stroke-width="4" stroke-dasharray="8 8"/>'
+        f'<path d="M190 138 Q248 148 250 186" fill="none" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<rect x="98" y="188" width="204" height="124" rx="18" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="120" y="206" width="160" height="52" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M136 226 H178 M136 240 H214" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        f'<circle cx="152" cy="284" r="11" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<circle cx="186" cy="284" r="11" fill="{SAND}" stroke="{LINE}" stroke-width="4"/>'
+        f'<circle cx="220" cy="284" r="11" fill="{SAND}" stroke="{LINE}" stroke-width="4"/>'
+        f'<circle cx="266" cy="284" r="14" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def thermometer():
+    return svg(
+        f'<g transform="rotate(-28 200 220)">'
+        f'<rect x="52" y="200" width="44" height="30" rx="12" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="90" y="190" width="240" height="50" rx="24" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="206" y="202" width="102" height="26" rx="7" fill="{SAGE}" stroke="{LINE}" stroke-width="4"/>'
+        f'<circle cx="132" cy="215" r="11" fill="{SAND}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M232 215 H282" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        f'</g>'
+    )
+
+
+def nebulizer():
+    return svg(
+        f'<rect x="76" y="212" width="136" height="100" rx="18" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="144" cy="262" r="26" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M144 250 V262 L154 270" stroke="{LINE}" stroke-width="4" stroke-linecap="round" fill="none"/>'
+        f'<path d="M144 212 Q220 164 258 190" fill="none" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<rect x="252" y="146" width="56" height="76" rx="14" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="262" y="126" width="36" height="26" rx="9" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M268 172 H292" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="{SAGE_D}"/>' for x, y in ((252, 106), (280, 92), (306, 112)))
+        + f'<path d="M100 298 H188" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def pulse_oximeter():
+    return svg(
+        f'<path d="M62 232 H150 Q170 232 170 252 V272 Q170 292 150 292 H62 Q42 292 42 272 V252 Q42 232 62 232 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="84" cy="246" rx="14" ry="8" fill="{WHITE}" stroke="{SOFT}" stroke-width="3"/>'
+        f'<rect x="140" y="148" width="150" height="128" rx="26" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="160" y="168" width="110" height="56" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M178 186 q14 20 0 30 q-14 -10 0 -30" fill="{WHITE}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M216 186 H252 M216 200 H240 M216 214 H248" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        f'<circle cx="184" cy="248" r="10" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<circle cx="216" cy="248" r="10" fill="{SAND}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M240 234 q10 8 0 16" fill="none" stroke="{SAGE_D}" stroke-width="5" stroke-linecap="round"/>'
+    )
+
+
+def tableware_grip():
+    return svg(
+        f'<rect x="132" y="98" width="34" height="154" rx="17" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="149" cy="286" rx="42" ry="30" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M128 286 Q149 300 170 286" fill="none" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="230" y="98" width="34" height="142" rx="17" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M228 244 H264" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'<path d="M232 246 V322 M243 246 V322 M254 246 V322 M264 246 V322" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'<path d="M140 124 H158 M238 124 H256" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def non_slip_tape():
+    dots = "".join(
+        f'<circle cx="{x}" cy="{y}" r="3.6" fill="{LINE}"/>'
+        for y in (250, 268) for x in range(196, 322, 18)
+    )
+    return svg(
+        f'<circle cx="140" cy="200" r="66" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="140" cy="200" r="58" fill="none" stroke="{SOFT}" stroke-width="4" stroke-dasharray="8 8"/>'
+        f'<circle cx="140" cy="200" r="26" fill="{BG}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="186" y="236" width="148" height="46" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        + dots
+        + f'<path d="M186 259 H196" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+    )
+
+
+def pill_box():
+    dividers = "".join(
+        f'<path d="M{x} 190 V290" stroke="{LINE}" stroke-width="4"/>' for x in (107, 144, 181, 218, 255, 292)
+    )
+    dots = "".join(
+        f'<circle cx="{x}" cy="240" r="5" fill="{LINE}"/>' for x in (88, 125, 162, 199, 236, 273, 310)
+    )
+    return svg(
+        f'<rect x="70" y="190" width="260" height="100" rx="16" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        + dividers
+        + f'<rect x="70" y="190" width="37" height="100" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="74" y="150" width="33" height="44" rx="8" fill="{SAND}" stroke="{LINE}" stroke-width="5" transform="rotate(-14 90 190)"/>'
+        + dots
+    )
+
+
+def big_clock():
+    import math
+    ticks = ""
+    for i in range(12):
+        ang = math.radians(i * 30)
+        x1 = 200 + 78 * math.sin(ang)
+        y1 = 200 - 78 * math.cos(ang)
+        x2 = 200 + 66 * math.sin(ang)
+        y2 = 200 - 66 * math.cos(ang)
+        w = 9 if i % 3 == 0 else 5
+        ticks += f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f}" stroke="{LINE}" stroke-width="{w}" stroke-linecap="round"/>'
+    return svg(
+        f'<circle cx="200" cy="200" r="104" fill="{SAND}" stroke="{LINE}" stroke-width="8"/>'
+        f'<circle cx="200" cy="200" r="88" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        + ticks
+        + f'<path d="M200 200 V142" stroke="{LINE}" stroke-width="12" stroke-linecap="round"/>'
+        f'<path d="M200 200 L248 228" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<circle cx="200" cy="200" r="10" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<rect x="188" y="70" width="24" height="24" rx="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
 PRODUCT_ART = {
     "adult-walker": adult_walker,
     "rollator": rollator,
@@ -512,6 +921,37 @@ PRODUCT_ART = {
     "yeongyangmat-black-sesame-tarak": tarak_black_sesame,
     "yeongyangmat-pumpkin-tarak": tarak_pumpkin,
     "yeongyangmat-shiitake-mieum": mieum_shiitake,
+    # ---- 2026-12-30 (1회차) 소싱 30종
+"walker-forward": walker_forward,
+    "rollator-three-wheel": rollator_three_wheel,
+    "cane-folding": cane_folding,
+    "cane-seat": cane_seat,
+    "wheelchair-lightweight": wheelchair_lightweight,
+    "power-wheelchair": power_wheelchair,
+    "bed-rail": bed_rail,
+    "positioning-belt": positioning_belt,
+    "pressure-mattress-static": pressure_mattress_static,
+    "waterproof-bed-cover": waterproof_bed_cover,
+    "fall-alarm-mat": fall_alarm_mat,
+    "tub-grab-handle": tub_grab_handle,
+    "non-slip-liquid": non_slip_liquid,
+    "bath-board": bath_board,
+    "shower-chair-swivel": shower_chair_swivel,
+    "floor-grab-bar": floor_grab_bar,
+    "commode-backrest": commode_backrest,
+    "toilet-safety-frame": toilet_safety_frame,
+    "bedpan": bedpan,
+    "urinal-portable": urinal_portable,
+    "adult-diaper-night": adult_diaper_night,
+    "disposable-pad": disposable_pad,
+    "blood-pressure-monitor": blood_pressure_monitor,
+    "thermometer": thermometer,
+    "nebulizer": nebulizer,
+    "pulse-oximeter": pulse_oximeter,
+    "tableware-grip": tableware_grip,
+    "non-slip-tape": non_slip_tape,
+    "pill-box": pill_box,
+    "big-clock": big_clock,
 }
 
 
