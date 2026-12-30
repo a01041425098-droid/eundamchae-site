@@ -1,6 +1,6 @@
 # 은담채 (비공개 미리보기 · noindex, nofollow)
 
-부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목과 생활·의료기기 54품목, ㈜푸른가족 식품 10품목.
+부모님 돌봄 복지용구·생활 안전용품 안내몰. 장기요양 복지용구 고시 품목과 생활·의료기기 84품목, ㈜푸른가족 식품 10품목.
 가격은 복지용구 '별도 문의 · 급여 적용 여부 확인', 식품 '별도 문의'. 복지용구 급여는 공단 지정 복지용구사업소에서만 이용 가능. 식품은 급여 대상 아님.
 문의: 주식회사 세보에너지 · 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1
 
@@ -78,3 +78,33 @@
 - 미끄럼방지 테이프: https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-tape.html
 - 요일별 약통 (약 보관함, 비급여): https://a01041425098-droid.github.io/eundamchae-site/p/pill-box.html
 - 큰 글씨 시계 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/big-clock.html
+- 기립 보조 의자 (전동 리프트 체어·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/lift-chair.html
+- 휠체어 무릎 담요 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/wheelchair-blanket.html
+- 수동휠체어 발받침 (교체용·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/wheelchair-footrest.html
+- 지팡이 고무 끝캡 (교체용·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/cane-tip.html
+- 보행기 앞 바구니 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/walker-basket.html
+- 침대 사다리 (기립 보조 로프·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/bed-ladder.html
+- 방수 베개커버 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/waterproof-pillow-cover.html
+- 침대 옆 야간등 (모션 감지·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/bedside-night-light.html
+- 자세변환용구 (삼각 쐐기 쿠션): https://a01041425098-droid.github.io/eundamchae-site/p/wedge-cushion.html
+- 욕창예방방석 (에어셀형): https://a01041425098-droid.github.io/eundamchae-site/p/air-cushion.html
+- 목욕의자 (팔걸이형): https://a01041425098-droid.github.io/eundamchae-site/p/bath-chair-armrest.html
+- 욕조 미끄럼방지 스티커 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/non-slip-sticker.html
+- 샤워 호스 연장 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/shower-hose-extension.html
+- 욕실 발판 (욕조 오르내리는 단·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/bath-step-stool.html
+- 샴푸캡 (머리 감기 모자·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/shampoo-cap.html
+- 변기 높임판 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/toilet-seat-raiser.html
+- 변기 발받침대 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/toilet-footstool.html
+- 기저귀 갈이 매트 (방수·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/diaper-changing-mat.html
+- 냄새 차단 기저귀 휴지통 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/diaper-pail.html
+- 간병용 물티슈 (대형·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/care-wipes.html
+- 경사로 (실외용·대여): https://a01041425098-droid.github.io/eundamchae-site/p/outdoor-ramp.html
+- 큰 손잡이 양손 컵 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/two-handle-cup.html
+- 흡착 미끄럼방지 식판 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/suction-plate.html
+- 문고리 보조 손잡이 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/door-handle-grip.html
+- 야광 스위치 커버 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/glow-switch.html
+- 큰 글씨 달력 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/big-print-calendar.html
+- 큰 글씨 큰소리 전화기 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/big-button-phone.html
+- 보호자 호출 벨 (무선·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/caregiver-call-bell.html
+- 휠체어용 식탁 (트레이·비급여): https://a01041425098-droid.github.io/eundamchae-site/p/wheelchair-tray.html
+- 개인용 혈당계 (비급여): https://a01041425098-droid.github.io/eundamchae-site/p/blood-glucose-meter.html

@@ -886,6 +886,410 @@ def big_clock():
     )
 
 
+# -*- coding: utf-8 -*-
+"""은담채 2026-12-31 (2회차) 소싱 30종 — 자체 제작 SVG 함수."""
+
+
+# ------------------------------------------------ 2026-12-31 (2회차) 소싱 30종
+
+def lift_chair():
+    return svg(
+        f'<rect x="150" y="84" width="104" height="148" rx="24" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="166" y="106" width="72" height="104" rx="18" fill="none" stroke="{SOFT}" stroke-width="4"/>'
+        f'<path d="M118 250 L282 224 L286 262 L124 288 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<rect x="100" y="206" width="26" height="68" rx="12" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="278" y="196" width="26" height="68" rx="12" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="126" y="280" width="148" height="42" rx="14" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="158" cy="312" r="11" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<circle cx="242" cy="312" r="11" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M84 268 V148" stroke="{SAGE_D}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M66 168 L84 140 L102 168" fill="none" stroke="{SAGE_D}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
+    )
+
+
+def wheelchair_blanket():
+    lines = ""
+    for x in (124, 152, 180, 208, 236, 264):
+        lines += f'<path d="M{x} 174 V294" stroke="{SOFT}" stroke-width="4"/>'
+    for y in (200, 230, 260, 288):
+        lines += f'<path d="M104 {y} H296" stroke="{SOFT}" stroke-width="4"/>'
+    fringe = "".join(
+        f'<path d="M{x} 310 V326" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        for x in range(104, 300, 16))
+    return svg(
+        f'<rect x="92" y="152" width="216" height="158" rx="26" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        + lines + fringe
+        + f'<path d="M104 186 H296" stroke="{SAGE_D}" stroke-width="8"/>'
+        + f'<path d="M132 160 V302 M268 160 V302" stroke="{SAGE_D}" stroke-width="8"/>'
+    )
+
+
+def wheelchair_footrest():
+    return svg(
+        f'<path d="M126 104 V206 Q126 236 156 246 L236 272" fill="none" stroke="{LINE}" stroke-width="14" stroke-linecap="round"/>'
+        f'<path d="M126 104 V206 Q126 236 156 246 L236 272" fill="none" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M228 258 L326 228 L336 258 L242 292 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<path d="M250 250 Q270 226 292 240" fill="none" stroke="{SAGE_D}" stroke-width="6" stroke-linecap="round"/>'
+        f'<circle cx="126" cy="112" r="12" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M104 96 H150" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M146 190 l38 10 M146 210 l38 10" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def cane_tip():
+    return svg(
+        f'<rect x="150" y="52" width="36" height="170" rx="14" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="138" y="208" width="60" height="30" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M128 238 H208 Q216 238 214 258 L210 300 Q208 320 188 320 H148 Q128 320 126 300 L122 258 Q120 238 128 238 Z" fill="{LINE}"/>'
+        f'<path d="M134 296 H202" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="270" y="214" width="64" height="26" rx="9" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M262 240 H342 Q350 240 348 258 L344 296 Q342 316 324 316 H280 Q262 316 260 296 L256 258 Q254 240 262 240 Z" fill="{SAGE_D}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M270 296 H336" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def walker_basket():
+    mesh = "".join(
+        f'<path d="M{x} 170 V266" stroke="{SOFT}" stroke-width="4"/>'
+        for x in (156, 184, 212, 240, 266))
+    holes = "".join(
+        f'<circle cx="{x}" cy="276" r="4" fill="{SOFT}"/>' for x in (154, 180, 206, 232, 256))
+    return svg(
+        f'<path d="M80 128 H320" stroke="{LINE}" stroke-width="10" stroke-linecap="round"/>'
+        f'<path d="M102 128 L84 114 M298 128 L316 114" stroke="{LINE}" stroke-width="11" stroke-linecap="round"/>'
+        f'<rect x="118" y="138" width="164" height="28" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M126 166 H274 L258 284 Q200 302 142 284 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        + mesh + holes
+        + f'<rect x="232" y="120" width="30" height="54" rx="7" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        + f'<path d="M232 136 H262" stroke="{SOFT}" stroke-width="4"/>'
+    )
+
+
+def bed_ladder():
+    rungs = "".join(
+        f'<rect x="118" y="{y}" width="124" height="16" rx="8" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        for y in (156, 202, 248, 294))
+    return svg(
+        f'<path d="M126 70 V326 M234 70 V326" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        + rungs
+        + f'<rect x="214" y="70" width="136" height="34" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="200" y="54" width="26" height="36" rx="11" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M126 84 H200" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+    )
+
+
+def waterproof_pillow_cover():
+    zipper = "".join(
+        f'<path d="M{x} 196 V206" stroke="{SAGE_D}" stroke-width="4" stroke-linecap="round"/>'
+        for x in range(112, 292, 14))
+    return svg(
+        f'<path d="M84 206 Q84 150 140 142 Q200 128 260 142 Q316 150 316 206 Q316 262 260 270 Q200 284 140 270 Q84 262 84 206 Z" fill="{SAGE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<path d="M104 206 Q104 164 148 158 Q200 146 252 158 Q296 164 296 206 Q296 248 252 254 Q200 266 148 254 Q104 248 104 206 Z" fill="{WHITE}" stroke="{SOFT}" stroke-width="4" stroke-linejoin="round"/>'
+        f'<path d="M84 206 H316" stroke="{LINE}" stroke-width="4"/>'
+        + zipper
+        + _drop(150, 78, 0.9) + _drop(232, 62, 1.0) + _drop(280, 96, 0.7)
+    )
+
+
+def bedside_night_light():
+    return svg(
+        f'<circle cx="170" cy="196" r="94" fill="#f1e8d4"/>'
+        f'<rect x="108" y="118" width="116" height="140" rx="26" fill="#efe2c4" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="136" y="142" width="76" height="92" rx="14" fill="{PUMP}" opacity=".6"/>'
+        f'<path d="M108 232 H224" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M80 132 q-24 34 0 68 M62 116 q-34 50 0 100" fill="none" stroke="{SAGE_D}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M160 86 q12 -16 24 0 q12 -16 24 0" fill="none" stroke="{SOFT}" stroke-width="5" stroke-linecap="round"/>'
+        f'<rect x="250" y="238" width="80" height="86" rx="16" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="276" cy="268" r="9" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M264 302 H318 M264 316 H298" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M224 262 H250" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def wedge_cushion():
+    return svg(
+        f'<path d="M84 294 H318 V150 Z" fill="{SAGE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<path d="M148 294 L304 196" stroke="{SOFT}" stroke-width="4" stroke-dasharray="8 8"/>'
+        + "".join(f'<circle cx="{x}" cy="{y}" r="4" fill="{SAGE_D}"/>' for x, y in ((190, 262), (232, 240)))
+        + f'<path d="M318 216 q16 8 0 20" fill="none" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+    )
+
+
+def air_cushion():
+    cells = "".join(
+        f'<circle cx="{x}" cy="{y}" r="20" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        for y in (182, 224, 266) for x in (132, 176, 220, 264))
+    return svg(
+        f'<rect x="88" y="140" width="224" height="168" rx="28" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        + cells
+        + f'<path d="M312 224 H344 V264" fill="none" stroke="{LINE}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+        f'<rect x="330" y="262" width="28" height="22" rx="7" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def bath_chair_armrest():
+    return svg(
+        f'<rect x="134" y="108" width="132" height="64" rx="16" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M160 132 H240 M160 150 H226" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="104" y="188" width="192" height="28" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="86" y="150" width="22" height="72" rx="10" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="292" y="150" width="22" height="72" rx="10" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M120 216 V310 M280 216 V310 M148 216 V310 M252 216 V310" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M120 270 H280" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        + _drop(330, 118, 0.7) + _drop(68, 140, 0.6)
+    )
+
+
+def non_slip_sticker():
+    def flower(cx, cy, s=1.0):
+        petals = "".join(
+            f'<circle cx="{cx + dx:.1f}" cy="{cy + dy:.1f}" r="{11 * s:.1f}" fill="{WHITE}" stroke="{LINE}" stroke-width="4"/>'
+            for dx, dy in ((0, -17 * s), (16 * s, -5 * s), (10 * s, 14 * s), (-10 * s, 14 * s), (-16 * s, -5 * s)))
+        return petals + f'<circle cx="{cx}" cy="{cy}" r="{8 * s:.1f}" fill="{SAGE}" stroke="{LINE}" stroke-width="4"/>'
+    return svg(
+        f'<rect x="76" y="120" width="248" height="210" rx="26" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        + flower(148, 190, 1.0) + flower(252, 190, 1.0) + flower(200, 268, 1.0)
+        + _drop(318, 86, 0.8)
+    )
+
+
+def shower_hose_extension():
+    loops = "".join(
+        f'<ellipse cx="222" cy="{cy}" rx="96" ry="26" fill="none" stroke="{LINE}" stroke-width="11"/>'
+        for cy in (252, 276, 300))
+    nozzles = "".join(
+        f'<circle cx="{x}" cy="{y}" r="4" fill="{LINE}"/>' for x in (104, 120, 136, 152) for y in (98, 110))
+    return svg(
+        f'<rect x="84" y="70" width="88" height="56" rx="20" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        + nozzles
+        + f'<rect x="114" y="126" width="28" height="22" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="110" y="146" width="36" height="102" rx="16" fill="{SAGE_D}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M120 170 V226" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        + loops
+        + f'<rect x="292" y="238" width="46" height="28" rx="9" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M304 252 H326" stroke="{LINE}" stroke-width="4" stroke-linecap="round"/>'
+        + _drop(80, 160, 0.7) + _drop(280, 108, 0.7)
+    )
+
+
+def bath_step_stool():
+    dots = "".join(
+        f'<circle cx="{x}" cy="{y}" r="4" fill="{SAGE_D}"/>' for y in (178, 192) for x in range(128, 280, 22))
+    return svg(
+        f'<rect x="104" y="164" width="192" height="30" rx="14" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        + dots
+        + f'<path d="M124 194 L110 316 M276 194 L290 316 M200 194 V316" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+        f'<path d="M118 260 H282" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+        f'<rect x="150" y="144" width="100" height="18" rx="9" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+    )
+
+
+def shampoo_cap():
+    return svg(
+        f'<path d="M112 212 Q112 108 200 108 Q288 108 288 212 Z" fill="{SAGE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<path d="M76 206 Q200 282 324 206 Q322 248 200 276 Q78 248 76 206 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<ellipse cx="200" cy="220" rx="56" ry="20" fill="{BG}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M150 150 q50 -22 100 0" fill="none" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        + _drop(140, 76, 0.9) + _drop(210, 58, 0.9) + _drop(272, 82, 0.8)
+    )
+
+
+def toilet_seat_raiser():
+    return svg(
+        f'<rect x="152" y="84" width="96" height="58" rx="12" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M200 142 V190" stroke="{LINE}" stroke-width="10" stroke-linecap="round"/>'
+        f'<path d="M142 256 Q142 322 200 322 Q258 322 258 256 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="250" rx="76" ry="36" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="232" rx="76" ry="36" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="232" rx="44" ry="18" fill="{BG}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="96" y="204" width="34" height="16" rx="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="270" y="204" width="34" height="16" rx="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M112 214 Q100 252 124 288 M288 214 Q300 252 276 288" fill="none" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+    )
+
+
+def toilet_footstool():
+    dots = "".join(
+        f'<circle cx="{x}" cy="{y}" r="4" fill="{SAGE_D}"/>'
+        for x, y in ((140, 246), (176, 234), (224, 234), (260, 246)))
+    return svg(
+        f'<path d="M92 258 Q200 218 308 258 L296 306 Q200 336 104 306 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<path d="M118 256 Q200 228 282 256" fill="none" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        + dots
+        + f'<path d="M132 298 Q200 320 268 298" fill="none" stroke="{SAGE}" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def diaper_changing_mat():
+    return svg(
+        f'<rect x="70" y="216" width="260" height="92" rx="18" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="102" y="150" width="196" height="76" rx="18" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M104 196 H296" stroke="{SOFT}" stroke-width="4" stroke-dasharray="10 8"/>'
+        f'<path d="M150 164 H250 Q256 164 256 172 V186 Q200 208 144 186 V172 Q144 164 150 164 Z" fill="{SAND}" stroke="{LINE}" stroke-width="5" stroke-linejoin="round"/>'
+        + _drop(330, 118, 0.8) + _drop(84, 128, 0.7)
+    )
+
+
+def diaper_pail():
+    return svg(
+        f'<path d="M122 164 H278 L266 318 Q200 338 134 318 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<rect x="116" y="156" width="168" height="14" rx="7" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<rect x="108" y="132" width="184" height="36" rx="14" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="186" y="112" width="28" height="22" rx="9" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="172" y="320" width="56" height="16" rx="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M150 208 H250 M150 234 H250 M150 260 H226" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M150 104 q10 -16 20 0 M230 104 q10 -16 20 0" fill="none" stroke="{SOFT}" stroke-width="5" stroke-linecap="round"/>'
+    )
+
+
+def care_wipes():
+    return svg(
+        f'<rect x="76" y="200" width="248" height="120" rx="22" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="150" y="176" width="100" height="34" rx="14" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M172 180 Q184 116 216 124 Q236 130 228 180 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="5" stroke-linejoin="round"/>'
+        f'<path d="M112 254 H288" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M112 276 H232" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="188" y="164" width="24" height="14" rx="6" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+    )
+
+
+def outdoor_ramp():
+    treads = ""
+    for i in range(1, 7):
+        t = i / 7
+        x = 110 + (322 - 110) * t
+        y = 300 - (300 - 190) * t
+        treads += f'<path d="M{x:.1f} {y:.1f} l11 26" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    return svg(
+        f'<path d="M60 322 H344" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M84 302 L322 190 L346 206 L112 322 Z" fill="{SAND}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        + treads
+        + f'<path d="M92 276 L330 162" stroke="{LINE}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M92 276 V302 M330 162 V190" stroke="{LINE}" stroke-width="7" stroke-linecap="round"/>'
+    )
+
+
+def two_handle_cup():
+    return svg(
+        f'<path d="M118 168 H282 V240 Q282 312 200 312 Q118 312 118 240 Z" fill="{WHITE}" stroke="{LINE}" stroke-width="6" stroke-linejoin="round"/>'
+        f'<ellipse cx="200" cy="168" rx="82" ry="22" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="168" rx="56" ry="12" fill="{BG}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M118 198 H86 Q58 198 58 234 Q58 270 86 270 H118" fill="none" stroke="{LINE}" stroke-width="13" stroke-linecap="round"/>'
+        f'<path d="M282 198 H314 Q342 198 342 234 Q342 270 314 270 H282" fill="none" stroke="{LINE}" stroke-width="13" stroke-linecap="round"/>'
+        f'<path d="M134 252 H266" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+    )
+
+
+def suction_plate():
+    return svg(
+        f'<ellipse cx="200" cy="296" rx="112" ry="24" fill="{SAGE_D}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="282" rx="112" ry="24" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="226" rx="136" ry="66" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<ellipse cx="200" cy="220" rx="116" ry="50" fill="none" stroke="{SOFT}" stroke-width="4"/>'
+        f'<path d="M200 172 V270" stroke="{SOFT}" stroke-width="4"/>'
+        f'<ellipse cx="146" cy="216" rx="38" ry="24" fill="{SAND}" stroke="{SOFT}" stroke-width="4"/>'
+        f'<ellipse cx="254" cy="216" rx="38" ry="24" fill="{SAGE}" stroke="{SOFT}" stroke-width="4"/>'
+        f'<rect x="252" y="284" width="46" height="16" rx="7" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+    )
+
+
+def door_handle_grip():
+    return svg(
+        f'<rect x="238" y="76" width="112" height="244" rx="12" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="272" cy="198" r="24" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="150" y="184" width="140" height="28" rx="14" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="110" y="170" width="112" height="56" rx="26" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M134 186 V210 M158 186 V210" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<circle cx="272" cy="198" r="8" fill="{LINE}"/>'
+    )
+
+
+def glow_switch():
+    rays = "".join(
+        f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{PUMP}" stroke-width="6" stroke-linecap="round"/>'
+        for x1, y1, x2, y2 in ((112, 60, 112, 76), (200, 48, 200, 66), (288, 60, 288, 76),
+                               (66, 108, 82, 116), (334, 108, 318, 116)))
+    return svg(
+        f'<rect x="108" y="96" width="184" height="184" rx="18" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="152" y="138" width="96" height="100" rx="12" fill="#f3e6c4" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M152 188 H248" stroke="{LINE}" stroke-width="4" stroke-dasharray="6 6"/>'
+        f'<rect x="188" y="168" width="24" height="40" rx="7" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        + rays
+    )
+
+
+def big_print_calendar():
+    cells = ""
+    for r in range(2):
+        for c in range(3):
+            x = 106 + c * 66
+            y = 168 + r * 62
+            fill = SAND if (r + c) % 2 else SAGE
+            cells += f'<rect x="{x}" y="{y}" width="48" height="44" rx="8" fill="{fill}" stroke="{LINE}" stroke-width="4"/>'
+            cells += f'<path d="M{x + 10} {y + 14} h28 M{x + 10} {y + 30} h20" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+    return svg(
+        f'<rect x="76" y="72" width="248" height="252" rx="18" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M76 90 Q76 72 94 72 H306 Q324 72 324 90 V132 H76 Z" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="126" y="52" width="18" height="40" rx="9" fill="{LINE}"/>'
+        f'<rect x="256" y="52" width="18" height="40" rx="9" fill="{LINE}"/>'
+        + cells
+    )
+
+
+def big_button_phone():
+    keys = "".join(
+        f'<circle cx="{x}" cy="{y}" r="17" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        for y in (214, 254, 294) for x in (162, 200, 238))
+    return svg(
+        f'<rect x="120" y="118" width="160" height="200" rx="20" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="132" y="90" width="136" height="46" rx="22" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<path d="M146 113 H254" stroke="{SOFT}" stroke-width="4" stroke-linecap="round"/>'
+        f'<rect x="140" y="146" width="120" height="30" rx="8" fill="{SAGE}" stroke="{LINE}" stroke-width="4"/>'
+        f'<path d="M152 161 H200" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        + keys
+        + f'<path d="M280 250 q26 -8 24 22" fill="none" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+    )
+
+
+def caregiver_call_bell():
+    return svg(
+        f'<rect x="58" y="144" width="118" height="164" rx="22" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="76" y="162" width="82" height="48" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M86 186 H148" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        f'<circle cx="117" cy="256" r="24" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M186 196 q26 12 0 28 M204 178 q46 32 0 64" fill="none" stroke="{SAGE_D}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M282 148 V186" stroke="{LINE}" stroke-width="6" stroke-linecap="round"/>'
+        f'<circle cx="282" cy="236" r="56" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="282" cy="236" r="28" fill="{WHITE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<circle cx="282" cy="236" r="8" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+    )
+
+
+def wheelchair_tray():
+    return svg(
+        f'<rect x="136" y="112" width="128" height="80" rx="16" fill="{SAGE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="70" y="204" width="52" height="28" rx="14" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="278" y="204" width="52" height="28" rx="14" fill="{SAGE_D}" stroke="{LINE}" stroke-width="5"/>'
+        f'<rect x="58" y="150" width="284" height="52" rx="16" fill="{SAND}" stroke="{LINE}" stroke-width="6"/>'
+        f'<circle cx="112" cy="176" r="14" fill="{BG}" stroke="{LINE}" stroke-width="4"/>'
+        f'<rect x="152" y="164" width="164" height="24" rx="8" fill="none" stroke="{SOFT}" stroke-width="4" stroke-dasharray="8 8"/>'
+        f'<path d="M90 232 V316 M310 232 V316" stroke="{LINE}" stroke-width="9" stroke-linecap="round"/>'
+    )
+
+
+def blood_glucose_meter():
+    return svg(
+        f'<rect x="126" y="110" width="132" height="196" rx="24" fill="{WHITE}" stroke="{LINE}" stroke-width="6"/>'
+        f'<rect x="146" y="134" width="92" height="50" rx="10" fill="{SAGE}" stroke="{LINE}" stroke-width="5"/>'
+        f'<path d="M160 152 H224 M160 168 H204" stroke="{LINE}" stroke-width="5" stroke-linecap="round"/>'
+        f'<circle cx="166" cy="218" r="11" fill="{SAGE_D}" stroke="{LINE}" stroke-width="4"/>'
+        f'<circle cx="218" cy="218" r="11" fill="{SAND}" stroke="{LINE}" stroke-width="4"/>'
+        f'<rect x="184" y="270" width="16" height="54" rx="6" fill="{SAND}" stroke="{LINE}" stroke-width="5"/>'
+        f'<circle cx="192" cy="330" r="10" fill="{BERRY}" stroke="{LINE}" stroke-width="4"/>'
+        + _drop(300, 130, 0.8)
+    )
+
+
 PRODUCT_ART = {
     "adult-walker": adult_walker,
     "rollator": rollator,
@@ -952,6 +1356,37 @@ PRODUCT_ART = {
     "non-slip-tape": non_slip_tape,
     "pill-box": pill_box,
     "big-clock": big_clock,
+    # ---- 2026-12-31 (2회차) 소싱 30종
+"lift-chair": lift_chair,
+    "wheelchair-blanket": wheelchair_blanket,
+    "wheelchair-footrest": wheelchair_footrest,
+    "cane-tip": cane_tip,
+    "walker-basket": walker_basket,
+    "bed-ladder": bed_ladder,
+    "waterproof-pillow-cover": waterproof_pillow_cover,
+    "bedside-night-light": bedside_night_light,
+    "wedge-cushion": wedge_cushion,
+    "air-cushion": air_cushion,
+    "bath-chair-armrest": bath_chair_armrest,
+    "non-slip-sticker": non_slip_sticker,
+    "shower-hose-extension": shower_hose_extension,
+    "bath-step-stool": bath_step_stool,
+    "shampoo-cap": shampoo_cap,
+    "toilet-seat-raiser": toilet_seat_raiser,
+    "toilet-footstool": toilet_footstool,
+    "diaper-changing-mat": diaper_changing_mat,
+    "diaper-pail": diaper_pail,
+    "care-wipes": care_wipes,
+    "outdoor-ramp": outdoor_ramp,
+    "two-handle-cup": two_handle_cup,
+    "suction-plate": suction_plate,
+    "door-handle-grip": door_handle_grip,
+    "glow-switch": glow_switch,
+    "big-print-calendar": big_print_calendar,
+    "big-button-phone": big_button_phone,
+    "caregiver-call-bell": caregiver_call_bell,
+    "wheelchair-tray": wheelchair_tray,
+    "blood-glucose-meter": blood_glucose_meter,
 }
 
 
