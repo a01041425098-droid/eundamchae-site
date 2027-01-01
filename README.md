@@ -1,6 +1,6 @@
 # 은담채 — 부모님 돌봄·생활 안전용품 (비공개 미리보기)
 
-- 라이브(비공개 미리보기): https://a01041425098-droid.github.io/eundamchae-site/
+- 라이브(비공개 미리보기): https://eundamchae.com/ (구 미리보기 https://a01041425098-droid.github.io/eundamchae-site/ → 자동 이동)
 - 상태: **noindex, nofollow** (전 페이지 `<meta name="robots">`), `robots.txt` `Disallow: /`, 주문·결제 없음, 가격 전부 `별도 문의 · 급여 적용 여부 확인`
 - 운영: 주식회사 세보에너지 · 대전광역시 대덕구 벚꽃길 116-1 · 1522-1506 · a01041425098@gmail.com
 
