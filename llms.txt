@@ -7,6 +7,7 @@
 ## 페이지
 - 홈: https://eundamchae.com/index.html
 - 전체 품목: https://eundamchae.com/shop/index.html
+- 요양·장기요양 준비 체크리스트: https://eundamchae.com/tools/care-checklist/
 - 이동·보행 보조: https://eundamchae.com/c/mobility.html
 - 침실·욕창 예방: https://eundamchae.com/c/bedroom.html
 - 욕실·안전 손잡이: https://eundamchae.com/c/bathroom.html
